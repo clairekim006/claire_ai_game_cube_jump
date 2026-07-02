@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cube Hop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="game-panel" aria-label="Cube Hop game">
+      <div class="topbar">
+        <div>
+          <h1>Cube Hop</h1>
+          <p>Jump over spikes and reach the flag.</p>
+        </div>
+        <div class="stats" aria-live="polite">
+          <span id="status">Ready</span>
+          <span id="progress">0%</span>
+        </div>
+      </div>
+
+      <canvas id="game" width="960" height="540" aria-label="Game canvas"></canvas>
+
+      <div class="controls">
+        <button id="jumpButton" type="button">Jump</button>
+        <button id="restartButton" type="button">Restart</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
